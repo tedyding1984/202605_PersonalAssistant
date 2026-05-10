@@ -1,0 +1,21 @@
+# Gradle
+source/.gradle
+source/build
+source/app/build
+source/gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.DS_Store
+.idea
+*.iml
+local.properties
+
+# Keystore
+*.jks
+*.keystore
+
+# Logs
+*.log
+
+# Local configuration
+source/local.properties
